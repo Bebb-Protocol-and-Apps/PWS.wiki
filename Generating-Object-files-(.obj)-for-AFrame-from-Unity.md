@@ -1,6 +1,6 @@
-Softwares used:
-Unity: https://unity.com/download
-Blender: https://www.blender.org/thanks/
+Softwares used:  
+Unity: https://unity.com/download  
+Blender: https://www.blender.org/thanks/  
 
 Started with creating a template project: 
 Sample -> 3D Sample Scene
