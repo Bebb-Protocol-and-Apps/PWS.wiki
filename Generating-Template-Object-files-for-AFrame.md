@@ -24,3 +24,17 @@ Make sure to select binary export format since Blender will fail to import ASCII
 
 
 # Importing FBX to Blender
+File -> import -> import fbx
+<img width="472" alt="image" src="https://user-images.githubusercontent.com/10234268/213938152-e3810d57-20ed-4e4d-b159-c3a880a893ba.png">
+
+Select the FBX file and click import
+<img width="798" alt="image" src="https://user-images.githubusercontent.com/10234268/213938190-1dd08e37-281e-4342-a224-06fb9ad165e3.png">
+
+# Exporting the FBX file to OBJ file
+Click export -> Wavefont obj file
+<img width="1922" alt="image" src="https://user-images.githubusercontent.com/10234268/213938293-323d1a64-3159-4cfc-91d3-b7cb2aa0c669.png">
+
+Save to the appropriate place and click exportfront obj
+<img width="798" alt="image" src="https://user-images.githubusercontent.com/10234268/213938327-7e4a7a1d-7eb8-46dd-abb6-1155ba23e6dc.png">
+
+
