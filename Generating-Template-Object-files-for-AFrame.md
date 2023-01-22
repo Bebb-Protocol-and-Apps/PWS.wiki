@@ -11,10 +11,12 @@ Sample -> 3D Sample Scene
 To export Unity Assets to FBX file, make sure to install the FBX Exporter First
 Windows -> Package Manager. Click Packages: Unity Registery and then search FBX:
 https://www.youtube.com/watch?v=-voE4FrU0Ms
+
 <img width="1920" alt="Screenshot 2023-01-22 150221" src="https://user-images.githubusercontent.com/10234268/213937642-e3b42ede-0490-47a9-8c7d-860f69a44d2c.png">
 
 ## Exporting an object
 Right click on the asset and click FBX export
+
 <img width="404" alt="image" src="https://user-images.githubusercontent.com/10234268/213938023-1fe4f408-3a18-4fb9-a198-53130474ce31.png">
 
 Make sure to select binary export format since Blender will fail to import ASCII FBX format
