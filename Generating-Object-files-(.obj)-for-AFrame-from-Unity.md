@@ -31,11 +31,17 @@ Select the FBX file and click import
 <img width="798" alt="image" src="https://user-images.githubusercontent.com/10234268/213938190-1dd08e37-281e-4342-a224-06fb9ad165e3.png">
 
 # Exporting the FBX file to OBJ file
+## Note: These instructions seem to export non-color
 Click export -> Wavefont obj file  
 <img width="1922" alt="image" src="https://user-images.githubusercontent.com/10234268/213938293-323d1a64-3159-4cfc-91d3-b7cb2aa0c669.png">
 
 Save to the appropriate place and click exportfront obj  
 <img width="798" alt="image" src="https://user-images.githubusercontent.com/10234268/213938327-7e4a7a1d-7eb8-46dd-abb6-1155ba23e6dc.png">
+
+# Attempts to export obj file with color
+Click export -> Wavefront obj file
+Select the colors and triangulated mesh on the side
+<img width="531" alt="image" src="https://user-images.githubusercontent.com/10234268/215002817-aa162d91-c5d3-44f5-a919-8ee2cd8f5fd1.png">
 
 
 
