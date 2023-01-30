@@ -43,5 +43,8 @@ Click export -> Wavefront obj file
 Select the colors and triangulated mesh on the side
 <img width="531" alt="image" src="https://user-images.githubusercontent.com/10234268/215002817-aa162d91-c5d3-44f5-a919-8ee2cd8f5fd1.png">
 
+# Exporting as glb or gltf
+Click exprot glb
+<img width="797" alt="image" src="https://user-images.githubusercontent.com/10234268/215371203-3ec98844-07de-4519-b28c-9acc6511b4d6.png">
 
 
